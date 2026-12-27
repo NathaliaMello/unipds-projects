@@ -1,0 +1,13 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: mysql-account
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: account
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-account-data:/var/lib/mysql
+volumes:
+  mysql-account-data:
