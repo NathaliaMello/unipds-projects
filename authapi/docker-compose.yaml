@@ -1,0 +1,13 @@
+services:
+  mysql:
+    image: mysql:8.4
+    container_name: mysql-authapi
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: authapi
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql-authapi-data:/var/lib/mysql
+volumes:
+  mysql-authapi-data:
